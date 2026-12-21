@@ -14,7 +14,7 @@ const haberler = [
 ];
 
 {
-    baslik: "TOKUR AJANS yayında",
+    baslik: "Made ın eu",
     kategori: "Dünya",
     tarih: "21 Aralık 2026",
     fotograf: "",
