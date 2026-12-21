@@ -13,12 +13,4 @@ const haberler = [
   }
 ];
 
-{
-    baslik: "Made ın eu",
-    kategori: "Dünya",
-    tarih: "21 Aralık 2026",
-    fotograf: "",
-    icerik: "TOKUR AJANS haber sitesi yayına hazır. Avrupa'da made ın eu başlatıldı türkiye bu sürecin içine alınmadı..",
-    kaynak: ""
-  }
-];
+
