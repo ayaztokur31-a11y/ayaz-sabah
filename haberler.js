@@ -1,5 +1,5 @@
 
-const haberler = [
+
   {
     baslik: "TOKUR AJANS yayında",
     kategori: "Dünya",
