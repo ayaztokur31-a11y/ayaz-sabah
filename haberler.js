@@ -11,4 +11,4 @@ const haberler = [
     icerik: "TOKUR AJANS haber sitesi yayına hazır. Yeni haberler bu dosyaya eklenerek yayınlanabilir..",
     kaynak: ""
   }
-+ ];
+ ];
